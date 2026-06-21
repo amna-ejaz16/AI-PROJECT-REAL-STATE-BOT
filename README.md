@@ -117,3 +117,4 @@ Prompts for a city (defaults to Karachi if left blank), prints the report to the
 | Sidebar shows `❌ GROQ_API_KEY missing` | Add a `.env` file with `GROQ_API_KEY=...` in the project root. |
 | `⚠️ SERPER_API_KEY missing (web search disabled)` | Optional — the app still works, but the researcher will rely on the model's own knowledge instead of live search. |
 | Analysis fails or times out | You may have hit a Groq rate limit. Wait ~60 seconds and retry, or run `python crew.py` in a terminal to see the full traceback. |
+"# AI Real Estate Bot" 
