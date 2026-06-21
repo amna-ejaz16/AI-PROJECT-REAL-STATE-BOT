@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+Pipfile.lock
+streamlit_log.txt
+final_investment_report.txt
+research_output.txt
